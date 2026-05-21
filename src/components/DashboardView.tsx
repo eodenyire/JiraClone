@@ -330,7 +330,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       <div className="flex-1 flex overflow-hidden min-h-0">
         
         {/* ===================== LEFT SIDEBAR INTERNAL COPY ===================== */}
-        <aside className="hidden md:flex w-60 border-r border-[#dfe1e6] bg-[#fafbfc] flex-col shrink-0 select-none">
+        <aside className="hidden">
           
           <div className="p-4 py-3 border-b border-blank-none flex items-center justify-between">
             <div className="flex items-center gap-2">

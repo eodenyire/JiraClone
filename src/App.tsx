@@ -238,14 +238,12 @@ export default function App() {
             className="flex w-full h-screen overflow-hidden"
           >
             {/* Sidebar Left panel */}
-            {activeView !== 'dashboard' && (
-              <Sidebar 
-                currentProject={currentProject} 
-                activeView={activeView} 
-                onViewChange={setActiveView}
-                onOpenWizard={handleOpenWizard}
-              />
-            )}
+            <Sidebar 
+              currentProject={currentProject} 
+              activeView={activeView} 
+              onViewChange={handleDashboardNavigate}
+              onOpenWizard={handleOpenWizard}
+            />
 
             {/* Modular Views Content Area */}
             <main className="flex-1 flex flex-col h-full overflow-hidden">
