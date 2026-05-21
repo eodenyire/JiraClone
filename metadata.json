@@ -1,0 +1,6 @@
+{
+  "name": "Unified Agile Workspace",
+  "description": "An integrated workspace combining Jira-style project tracking, Confluence-style collaborative documentation, and Trello-style card canvas boards in a single unified dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
