@@ -111,7 +111,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       subtext: '9 minutes ago',
       type: 'project',
       onClick: () => {
-        onNavigate('jira', 'board');
+        onNavigate('jira', 'summary');
         setIsRecentOpen(false);
       }
     }
@@ -415,7 +415,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   {/* Active Workspace mapping - e.g., Wekeza Bank */}
                   <button 
                     type="button"
-                    onClick={() => onNavigate('jira', 'board')}
+                    onClick={() => onNavigate('jira', 'summary')}
                     className="w-full flex items-center gap-2.5 px-3 py-1.5 rounded-md hover:bg-[#ebecf0] text-[#0052cc] text-left font-sans transition"
                   >
                     {/* Blue wave visual mimicking professional space logo avatar */}
@@ -585,7 +585,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       </div>
                       <div className="min-w-0">
                         <h4 
-                          onClick={() => onNavigate('jira', 'board')}
+                          onClick={() => onNavigate('jira', 'summary')}
                           className="text-[13px] font-bold text-[#172b4d] hover:text-[#0052cc] transition cursor-pointer truncate leading-tight"
                         >
                           {currentProject.name}
